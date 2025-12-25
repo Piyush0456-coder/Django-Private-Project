@@ -48,6 +48,7 @@ class Customer(models.Model):
     membership = models.CharField(
         max_length=1, choices=MEMBERSHIP_CHOICES, default=MEMBERSHIP_BRONZE
     )
+<<<<<<< HEAD
     
     class Meta:
         db_table = 'store_customers'
@@ -55,11 +56,22 @@ class Customer(models.Model):
             models.Index(fields=['last_name', 'first_name'])
         ]        
         
+=======
+     
+>>>>>>> 906d05f9383b1729838352dfde8c3b78791072ec
     # no required to creadte a address field here as we will create a 
     # separate address model Django automatically will create a
     # relationship between customer and address model.
 
 
+<<<<<<< HEAD
+=======
+class meta:
+    first_name = "GiveName"
+    second_name = "FamilyName"    
+    
+
+>>>>>>> 906d05f9383b1729838352dfde8c3b78791072ec
 class Order(models.Model):
     Payment_Pending = "P"
     Payment_Complete = "C"
@@ -100,7 +112,11 @@ class Cart(models.Model):
     
     
 class CartItem(models.Model):
+<<<<<<< HEAD
     cart = models.ForeignKey(Cart, on_delete=models.CASCADE)
+=======
+    cart_name = models.ForeignKey(Cart, on_delete=models.CASCADE)
+>>>>>>> 906d05f9383b1729838352dfde8c3b78791072ec
     product = models.ForeignKey(Products, on_delete=models.CASCADE)
     quantity = models.PositiveSmallIntegerField()
 

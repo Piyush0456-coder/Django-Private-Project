@@ -8,6 +8,13 @@ class Tag(models.Model):
     label = models.CharField(max_length=255)
     
     
+<<<<<<< HEAD
+=======
+class Meta:
+    ordering = ['label']
+    
+    
+>>>>>>> 906d05f9383b1729838352dfde8c3b78791072ec
 class TaggedItem(models.Model):
     # What tag applied to what object
     tag = models.ForeignKey(Tag, on_delete=models.CASCADE)
