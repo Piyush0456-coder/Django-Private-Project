@@ -1,0 +1,2 @@
+This is a static file for testing data
+In this files created by txt 
